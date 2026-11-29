@@ -437,7 +437,7 @@ $text = "<div class='container-fluid" . (survey_bs3_theme_active() ? " survey-bs
 // Render messages (inside the wrapper so the BS5 spacing classes resolve
 // on classic BS3 themes as well)
 if($mes->hasMessage()){
-	$text = "<div class='alert alert-info text-center mb-3'>{$mes->render()}</div>" . $text;
+	$text = "<div class='mb-3'>{$mes->render()}</div>" . $text;
 }
 
 $isBuilderMode = !empty($_POST['create']) || !empty($_POST['edit']);
